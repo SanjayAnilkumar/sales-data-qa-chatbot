@@ -1,0 +1,241 @@
+order_id,order_date,region,product_category,units,unit_price,salesperson
+ORD-0001,2025-04-25,North,Clothing,8,799,Ravi
+ORD-0002,2025-04-15,North,Home & Kitchen,14,199,Asha
+ORD-0003,2025-04-06,South,Furniture,17,199,Meera
+ORD-0004,2025-07-23,West,Furniture,15,999,Asha
+ORD-0005,2025-06-13,West,Clothing,9,499,Ravi
+ORD-0006,2025-12-11,North,Electronics,13,299,Priya
+ORD-0007,2025-12-19,East,Electronics,15,299,Arjun
+ORD-0008,2025-03-22,East,Home & Kitchen,12,799,Karthik
+ORD-0009,2025-03-13,North,Furniture,10,299,Ravi
+ORD-0010,2025-04-14,West,Clothing,15,1499,Ravi
+ORD-0011,2026-01-15,East,Furniture,9,299,Meera
+ORD-0012,2025-06-25,South,Furniture,15,2499,Priya
+ORD-0013,2025-08-13,East,Electronics,8,199,Priya
+ORD-0014,2026-02-15,East,Electronics,7,1499,Ravi
+ORD-0015,2026-05-27,West,Office Supplies,5,999,Ravi
+ORD-0016,2025-09-10,East,Home & Kitchen,14,2499,Priya
+ORD-0017,2025-08-13,South,Home & Kitchen,16,299,Asha
+ORD-0018,2025-04-23,South,Furniture,14,299,Arjun
+ORD-0019,2026-01-26,West,Home & Kitchen,9,199,Karthik
+ORD-0020,2025-04-28,East,Clothing,4,999,Arjun
+ORD-0021,2025-06-11,West,Electronics,9,499,Meera
+ORD-0022,2025-04-19,East,Home & Kitchen,7,499,Priya
+ORD-0023,2025-06-15,North,Home & Kitchen,11,4999,Asha
+ORD-0024,2025-04-25,East,Clothing,8,199,Ravi
+ORD-0025,2025-03-22,North,Office Supplies,3,499,Ravi
+ORD-0026,2026-05-02,South,Clothing,17,2499,Ravi
+ORD-0027,2025-07-25,East,Office Supplies,12,4999,Meera
+ORD-0028,2026-04-08,North,Furniture,8,299,Priya
+ORD-0029,2025-01-22,South,Home & Kitchen,8,199,Asha
+ORD-0030,2025-03-02,South,Electronics,2,1499,Asha
+ORD-0031,2026-06-11,South,Clothing,16,799,Meera
+ORD-0032,2025-05-16,West,Furniture,16,2499,Ravi
+ORD-0033,2025-04-07,North,Office Supplies,12,2499,Arjun
+ORD-0034,2026-04-24,North,Electronics,2,2499,Karthik
+ORD-0035,2025-12-14,North,Furniture,7,799,Meera
+ORD-0036,2026-04-05,South,Office Supplies,6,999,Arjun
+ORD-0037,2025-09-13,North,Office Supplies,18,299,Asha
+ORD-0038,2025-01-16,North,Furniture,6,2499,Arjun
+ORD-0039,2026-05-08,South,Office Supplies,2,499,Arjun
+ORD-0040,2025-01-03,West,Clothing,15,999,Arjun
+ORD-0041,2026-05-14,South,Furniture,10,799,Asha
+ORD-0042,2025-03-04,East,Electronics,2,4999,Meera
+ORD-0043,2026-06-28,South,Electronics,17,299,Ravi
+ORD-0044,2025-03-12,North,Furniture,13,299,Meera
+ORD-0045,2025-09-10,North,Home & Kitchen,3,2499,Karthik
+ORD-0046,2026-06-20,East,Clothing,7,1499,Ravi
+ORD-0047,2025-09-29,West,Furniture,10,4999,Priya
+ORD-0048,2025-03-16,North,Office Supplies,4,299,Meera
+ORD-0049,2025-08-07,East,Furniture,12,299,Ravi
+ORD-0050,2026-01-14,East,Furniture,15,999,Meera
+ORD-0051,2026-06-26,North,Home & Kitchen,10,299,Ravi
+ORD-0052,2025-09-28,North,Electronics,18,499,Priya
+ORD-0053,2025-10-16,South,Clothing,7,999,Meera
+ORD-0054,2026-05-16,East,Electronics,3,2499,Priya
+ORD-0055,2025-02-15,North,Clothing,5,999,Ravi
+ORD-0056,2026-03-29,West,Home & Kitchen,1,299,Asha
+ORD-0057,2025-06-02,North,Clothing,18,499,Arjun
+ORD-0058,2025-05-11,North,Clothing,12,199,Priya
+ORD-0059,2025-08-04,South,Electronics,12,2499,Meera
+ORD-0060,2025-06-08,South,Furniture,6,2499,Asha
+ORD-0061,2025-07-03,East,Office Supplies,8,999,Ravi
+ORD-0062,2025-04-21,West,Electronics,16,799,Ravi
+ORD-0063,2026-04-17,East,Clothing,8,799,Asha
+ORD-0064,2025-07-17,West,Clothing,9,299,Priya
+ORD-0065,2025-12-26,West,Home & Kitchen,11,199,Asha
+ORD-0066,2025-09-25,South,Home & Kitchen,9,199,Asha
+ORD-0067,2026-03-21,East,Clothing,14,299,Arjun
+ORD-0068,2025-07-14,East,Electronics,14,199,Meera
+ORD-0069,2025-07-21,East,Office Supplies,3,1499,Meera
+ORD-0070,2025-11-18,North,Clothing,17,999,Karthik
+ORD-0071,2026-02-23,East,Office Supplies,10,499,Ravi
+ORD-0072,2026-03-07,West,Furniture,10,2499,Meera
+ORD-0073,2025-01-01,East,Clothing,7,2499,Meera
+ORD-0074,2025-11-26,West,Office Supplies,15,799,Meera
+ORD-0075,2026-04-30,South,Electronics,10,1499,Asha
+ORD-0076,2025-08-29,East,Furniture,7,499,Asha
+ORD-0077,2025-02-17,South,Office Supplies,3,4999,Arjun
+ORD-0078,2025-07-19,West,Office Supplies,13,799,Ravi
+ORD-0079,2025-01-06,North,Office Supplies,8,499,Karthik
+ORD-0080,2026-06-15,West,Electronics,18,799,Asha
+ORD-0081,2026-04-13,South,Office Supplies,17,1499,Arjun
+ORD-0082,2026-06-01,West,Home & Kitchen,15,499,Karthik
+ORD-0083,2026-05-02,West,Clothing,8,999,Meera
+ORD-0084,2026-05-12,South,Clothing,15,299,Karthik
+ORD-0085,2025-10-20,South,Clothing,11,1499,Meera
+ORD-0086,2025-03-24,South,Furniture,8,2499,Karthik
+ORD-0087,2025-06-06,South,Electronics,14,2499,Priya
+ORD-0088,2026-04-23,West,Electronics,7,2499,Arjun
+ORD-0089,2025-01-21,West,Office Supplies,1,1499,Priya
+ORD-0090,2026-02-04,West,Home & Kitchen,18,799,Arjun
+ORD-0091,2025-08-13,East,Office Supplies,16,199,Arjun
+ORD-0092,2025-12-11,West,Furniture,15,499,Meera
+ORD-0093,2025-01-28,West,Home & Kitchen,1,299,Karthik
+ORD-0094,2026-03-15,South,Office Supplies,6,199,Priya
+ORD-0095,2026-01-24,East,Furniture,15,1499,Priya
+ORD-0096,2026-01-24,East,Office Supplies,9,299,Arjun
+ORD-0097,2025-01-20,North,Clothing,8,299,Karthik
+ORD-0098,2025-02-11,North,Furniture,7,199,Meera
+ORD-0099,2025-06-06,South,Furniture,16,299,Meera
+ORD-0100,2025-08-12,West,Clothing,12,499,Meera
+ORD-0101,2025-04-28,South,Clothing,4,199,Priya
+ORD-0102,2026-01-20,West,Furniture,3,799,Asha
+ORD-0103,2025-11-05,North,Home & Kitchen,2,1499,Meera
+ORD-0104,2026-03-15,East,Electronics,17,1499,Asha
+ORD-0105,2026-03-07,West,Electronics,14,1499,Karthik
+ORD-0106,2026-04-16,South,Office Supplies,6,999,Meera
+ORD-0107,2026-05-11,West,Office Supplies,9,1499,Ravi
+ORD-0108,2025-03-30,East,Office Supplies,8,4999,Meera
+ORD-0109,2026-01-24,East,Electronics,16,1499,Ravi
+ORD-0110,2026-05-15,South,Clothing,9,1499,Priya
+ORD-0111,2025-10-10,North,Home & Kitchen,7,299,Ravi
+ORD-0112,2026-02-21,West,Home & Kitchen,8,4999,Karthik
+ORD-0113,2026-05-18,West,Electronics,3,999,Ravi
+ORD-0114,2026-02-19,South,Clothing,12,4999,Meera
+ORD-0115,2026-06-28,East,Office Supplies,18,1499,Priya
+ORD-0116,2026-04-10,East,Clothing,9,799,Asha
+ORD-0117,2025-07-17,East,Electronics,18,499,Ravi
+ORD-0118,2025-08-10,West,Clothing,17,999,Asha
+ORD-0119,2025-07-18,East,Furniture,12,499,Priya
+ORD-0120,2025-01-15,South,Clothing,2,199,Meera
+ORD-0121,2025-10-27,South,Office Supplies,4,199,Meera
+ORD-0122,2025-10-19,West,Office Supplies,15,1499,Ravi
+ORD-0123,2025-02-22,East,Office Supplies,4,299,Arjun
+ORD-0124,2026-05-19,North,Home & Kitchen,2,499,Ravi
+ORD-0125,2025-11-08,North,Furniture,4,2499,Meera
+ORD-0126,2025-08-20,West,Office Supplies,15,999,Meera
+ORD-0127,2026-03-16,East,Home & Kitchen,2,299,Ravi
+ORD-0128,2025-08-05,East,Electronics,6,799,Ravi
+ORD-0129,2025-03-18,South,Electronics,14,4999,Karthik
+ORD-0130,2026-04-27,East,Electronics,8,999,Karthik
+ORD-0131,2025-10-17,West,Electronics,8,999,Karthik
+ORD-0132,2025-07-22,West,Electronics,18,799,Karthik
+ORD-0133,2025-06-02,East,Furniture,3,199,Ravi
+ORD-0134,2025-11-11,East,Office Supplies,4,4999,Karthik
+ORD-0135,2025-11-08,West,Clothing,17,4999,Arjun
+ORD-0136,2025-03-24,North,Office Supplies,11,999,Asha
+ORD-0137,2025-04-04,South,Home & Kitchen,1,999,Meera
+ORD-0138,2025-02-11,South,Office Supplies,17,4999,Priya
+ORD-0139,2025-07-05,West,Office Supplies,3,4999,Priya
+ORD-0140,2026-02-23,East,Clothing,4,499,Priya
+ORD-0141,2026-02-26,West,Clothing,13,199,Arjun
+ORD-0142,2025-04-01,East,Clothing,11,299,Arjun
+ORD-0143,2026-06-11,North,Home & Kitchen,15,2499,Asha
+ORD-0144,2025-07-12,East,Home & Kitchen,16,4999,Asha
+ORD-0145,2025-07-28,East,Home & Kitchen,5,999,Arjun
+ORD-0146,2026-05-12,North,Electronics,8,499,Priya
+ORD-0147,2025-01-15,West,Electronics,8,299,Arjun
+ORD-0148,2025-05-01,South,Office Supplies,10,999,Arjun
+ORD-0149,2026-05-10,West,Furniture,15,499,Arjun
+ORD-0150,2025-07-15,South,Electronics,9,2499,Priya
+ORD-0151,2026-06-04,East,Electronics,10,999,Meera
+ORD-0152,2026-05-17,South,Office Supplies,18,4999,Priya
+ORD-0153,2025-12-07,West,Office Supplies,11,799,Karthik
+ORD-0154,2025-09-02,West,Furniture,14,199,Priya
+ORD-0155,2026-04-30,West,Office Supplies,5,4999,Asha
+ORD-0156,2025-05-10,East,Electronics,15,299,Meera
+ORD-0157,2026-04-13,North,Furniture,14,499,Asha
+ORD-0158,2026-04-26,East,Clothing,13,299,Priya
+ORD-0159,2026-01-25,East,Office Supplies,18,199,Meera
+ORD-0160,2025-03-12,South,Clothing,8,299,Arjun
+ORD-0161,2025-04-11,North,Office Supplies,6,999,Asha
+ORD-0162,2025-02-17,East,Electronics,10,1499,Priya
+ORD-0163,2026-03-18,South,Furniture,17,2499,Meera
+ORD-0164,2025-07-04,South,Furniture,3,2499,Meera
+ORD-0165,2025-09-04,West,Home & Kitchen,5,799,Arjun
+ORD-0166,2025-09-18,West,Clothing,1,4999,Priya
+ORD-0167,2025-06-11,North,Office Supplies,12,999,Karthik
+ORD-0168,2026-03-11,East,Office Supplies,10,799,Arjun
+ORD-0169,2026-05-10,North,Furniture,13,1499,Meera
+ORD-0170,2025-10-30,East,Electronics,13,999,Asha
+ORD-0171,2025-02-20,West,Clothing,8,1499,Ravi
+ORD-0172,2025-07-14,East,Furniture,4,199,Priya
+ORD-0173,2026-03-28,North,Home & Kitchen,12,499,Asha
+ORD-0174,2025-10-30,East,Office Supplies,6,799,Ravi
+ORD-0175,2026-01-10,East,Furniture,9,4999,Priya
+ORD-0176,2025-12-13,North,Office Supplies,3,499,Ravi
+ORD-0177,2026-02-11,East,Electronics,13,199,Priya
+ORD-0178,2025-05-07,West,Clothing,9,2499,Karthik
+ORD-0179,2026-01-16,North,Furniture,16,199,Meera
+ORD-0180,2025-12-02,South,Electronics,15,999,Karthik
+ORD-0181,2026-02-23,North,Furniture,2,199,Priya
+ORD-0182,2026-05-20,North,Electronics,8,499,Arjun
+ORD-0183,2026-04-10,East,Home & Kitchen,14,499,Arjun
+ORD-0184,2025-04-12,West,Home & Kitchen,14,999,Asha
+ORD-0185,2026-01-15,South,Office Supplies,15,799,Priya
+ORD-0186,2025-04-12,East,Home & Kitchen,12,199,Arjun
+ORD-0187,2025-10-10,South,Electronics,15,299,Karthik
+ORD-0188,2025-08-06,North,Electronics,11,799,Ravi
+ORD-0189,2025-07-30,North,Home & Kitchen,7,799,Ravi
+ORD-0190,2025-12-03,South,Home & Kitchen,1,999,Ravi
+ORD-0191,2025-05-14,East,Furniture,4,199,Ravi
+ORD-0192,2025-01-16,East,Furniture,11,199,Ravi
+ORD-0193,2025-09-29,North,Furniture,14,299,Karthik
+ORD-0194,2025-03-07,West,Office Supplies,12,299,Arjun
+ORD-0195,2026-05-31,South,Home & Kitchen,2,999,Arjun
+ORD-0196,2025-02-01,North,Office Supplies,13,2499,Karthik
+ORD-0197,2025-04-21,West,Office Supplies,3,299,Priya
+ORD-0198,2025-06-01,North,Furniture,9,1499,Arjun
+ORD-0199,2026-06-28,East,Office Supplies,17,2499,Asha
+ORD-0200,2025-04-28,South,Office Supplies,15,799,Arjun
+ORD-0201,2025-12-14,West,Office Supplies,14,299,Priya
+ORD-0202,2026-03-14,East,Clothing,12,499,Karthik
+ORD-0203,2026-05-01,North,Electronics,3,299,Arjun
+ORD-0204,2025-04-09,East,Furniture,18,199,Meera
+ORD-0205,2025-12-04,North,Office Supplies,12,2499,Karthik
+ORD-0206,2025-02-22,East,Home & Kitchen,10,1499,Asha
+ORD-0207,2026-06-04,South,Furniture,16,799,Asha
+ORD-0208,2025-12-25,East,Electronics,9,799,Arjun
+ORD-0209,2025-01-27,East,Electronics,6,999,Karthik
+ORD-0210,2025-11-13,East,Clothing,1,499,Ravi
+ORD-0211,2026-02-15,North,Furniture,1,299,Karthik
+ORD-0212,2026-06-28,South,Office Supplies,14,4999,Priya
+ORD-0213,2025-06-11,East,Clothing,11,299,Asha
+ORD-0214,2025-06-09,South,Home & Kitchen,2,299,Priya
+ORD-0215,2026-03-30,West,Office Supplies,15,2499,Priya
+ORD-0216,2025-08-09,North,Clothing,14,299,Priya
+ORD-0217,2026-05-14,East,Electronics,8,2499,Meera
+ORD-0218,2025-02-26,North,Furniture,10,799,Ravi
+ORD-0219,2025-09-19,East,Clothing,4,199,Arjun
+ORD-0220,2026-03-17,South,Furniture,13,799,Meera
+ORD-0221,2025-12-29,North,Office Supplies,2,2499,Asha
+ORD-0222,2026-04-16,North,Clothing,14,2499,Karthik
+ORD-0223,2026-03-04,East,Electronics,13,199,Priya
+ORD-0224,2025-06-25,West,Clothing,3,2499,Asha
+ORD-0225,2025-09-07,West,Home & Kitchen,13,299,Arjun
+ORD-0226,2025-11-14,East,Furniture,11,499,Asha
+ORD-0227,2026-06-07,North,Home & Kitchen,17,799,Priya
+ORD-0228,2025-12-26,South,Furniture,4,499,Priya
+ORD-0229,2025-07-22,South,Home & Kitchen,5,299,Ravi
+ORD-0230,2026-05-21,West,Home & Kitchen,15,1499,Karthik
+ORD-0231,2025-11-20,South,Office Supplies,3,4999,Arjun
+ORD-0232,2025-11-07,East,Home & Kitchen,2,1499,Meera
+ORD-0233,2025-03-17,East,Office Supplies,15,199,Asha
+ORD-0234,2026-01-13,East,Electronics,3,2499,Arjun
+ORD-0235,2025-02-12,West,Home & Kitchen,7,1499,Meera
+ORD-0236,2026-05-03,South,Electronics,15,299,Priya
+ORD-0237,2025-03-28,South,Electronics,8,4999,Arjun
+ORD-0238,2026-06-21,South,Clothing,12,999,Arjun
+ORD-0239,2026-02-23,East,Home & Kitchen,2,1499,Asha
+ORD-0240,2025-12-04,North,Home & Kitchen,13,999,Priya

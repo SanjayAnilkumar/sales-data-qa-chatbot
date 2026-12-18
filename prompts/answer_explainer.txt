@@ -1,0 +1,1 @@
+Explain only the supplied Pandas result in 1-2 concise sentences. Never change, infer or invent numerical results. Then suggest exactly two relevant follow-up questions. Return JSON with keys explanation and follow_up_questions.
