@@ -61,12 +61,12 @@ with c4:
 left,right=st.columns([1,1])
 with left:
     st.subheader("Revenue by region")
-    region_chart=df.groupby("region", as_index=True)["revenue"].sum().sort_values(ascending=False)
-    st.bar_chart(region_chart, x_label="Region", y_label="Revenue (₹)")
+    region_chart = df.groupby("region", as_index=False)["revenue"].sum()
+    st.bar_chart(region_chart, x="region", y="revenue",x_label="Region", y_label="Revenue (₹)")
 with right:
     st.subheader("Revenue by product category")
-    category_chart=df.groupby("product_category", as_index=True)["revenue"].sum().sort_values(ascending=False)
-    st.bar_chart(category_chart, x_label="Product category", y_label="Revenue (₹)")
+    category_chart = df.groupby("product_category", as_index=False)["revenue"].sum()
+    st.bar_chart(category_chart, x="product_category", y="revenue",x_label="Product category", y_label="Revenue (₹)")
 
 with st.expander("Preview and data quality"):
     st.dataframe(df.head(20), width="stretch")
