@@ -24,8 +24,7 @@ with st.sidebar:
     uploaded = st.file_uploader("Upload a sales CSV", type=["csv"])
     st.caption("Required columns: order_id, order_date, region, product_category, units, unit_price, salesperson")
     st.divider()
-    st.caption("For local use, set GROQ_API_KEY in a .env file. On Streamlit Cloud, add it under App settings → Secrets.")
-
+         
 try:
     if uploaded is not None:
         df = validate_and_prepare(pd.read_csv(uploaded))
@@ -43,27 +42,39 @@ units = int(df["units"].sum())
 avg_order = revenue / orders if orders else 0
 st.caption(f"Using: **{source_label}** · {len(df):,} rows")
 c1,c2,c3,c4 = st.columns(4)
-c1.metric("Total revenue", f"₹{revenue:,.2f}")
-c2.metric("Orders", f"{orders:,}")
-c3.metric("Units sold", f"{units:,}")
-c4.metric("Average order value", f"₹{avg_order:,.2f}")
+with c1:
+    with st.container(border=True):
+        st.metric("Total revenue", f"₹{revenue:,.2f}")
+
+with c2:
+    with st.container(border=True):
+        st.metric("Orders", f"{orders:,}")
+
+with c3:
+    with st.container(border=True):
+        st.metric("Units sold", f"{units:,}")
+
+with c4:
+    with st.container(border=True):
+        st.metric("Average order value", f"₹{avg_order:,.2f}")
 
 left,right=st.columns([1,1])
 with left:
     st.subheader("Revenue by region")
     region_chart=df.groupby("region", as_index=True)["revenue"].sum().sort_values(ascending=False)
-    st.bar_chart(region_chart)
+    st.bar_chart(region_chart, x_label="Region", y_label="Revenue (₹)")
 with right:
     st.subheader("Revenue by product category")
     category_chart=df.groupby("product_category", as_index=True)["revenue"].sum().sort_values(ascending=False)
-    st.bar_chart(category_chart)
+    st.bar_chart(category_chart, x_label="Product category", y_label="Revenue (₹)")
 
 with st.expander("Preview and data quality"):
     st.dataframe(df.head(20), width="stretch")
     st.write({"Rows": len(df), "Columns": len(df.columns), "Duplicate order IDs": int(df["order_id"].duplicated().sum()), "Date range": f"{df.order_date.min().date()} to {df.order_date.max().date()}"})
 
 st.divider()
-st.subheader("Ask your sales data")
+st.subheader("Ask a question")
+st.caption("Try: Which region generated the most revenue?")
 if "messages" not in st.session_state:
     st.session_state.messages=[]
 for msg in st.session_state.messages:
